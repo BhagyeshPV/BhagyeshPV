@@ -34,11 +34,23 @@ Extensive experience managing global operations, security compliance, vulnerabil
 
 ---
 
-### 📊 GitHub Stats
-![Bhagyesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=BhagyeshPV&show_icons=true&theme=github_dark)
+### 📈 GitHub Statistics
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=BhagyeshPV&show_icons=true&theme=github_dark" width="100%"/>
+</td>
+
+<td width="50%">
+<img src="https://streak-stats.demolab.com?user=BhagyeshPV&theme=github-dark" width="100%"/>
+</td>
+</tr>
+</table>
 
 ### Language Statistics 
 ![Langauge Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=BhagyeshPV&layout=compact&theme=github_dark)
 
 
 ### ![Visitor](https://komarev.com/ghpvc/?username=BhagyeshPV&color=blue)
+
