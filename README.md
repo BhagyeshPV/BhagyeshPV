@@ -38,15 +38,25 @@ Extensive experience managing global operations, security compliance, vulnerabil
 
 <table>
 <tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=BhagyeshPV&show_icons=true&theme=github_dark" width="100%"/>
+<td width="45%">
+<img src="https://streak-stats.demolab.com?user=BhagyeshPV&theme=github-dark" />
 </td>
 
-<td width="50%">
-<img src="https://streak-stats.demolab.com?user=BhagyeshPV&theme=github-dark" width="100%"/>
+<td width="30%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BhagyeshPV&theme=github_dark" />
 </td>
+
+<td width="25%">
+<img src="https://github-readme-stats.vercel.app/api?username=BhagyeshPV&show_icons=true&theme=github_dark"/>
+</td>
+
 </tr>
 </table>
+
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhagyeshPV&theme=github_dark" />
+</p>
 
 ### Language Statistics 
 ![Langauge Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=BhagyeshPV&layout=compact&theme=github_dark)
