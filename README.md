@@ -62,5 +62,12 @@ Extensive experience managing global operations, security compliance, vulnerabil
 ![Langauge Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=BhagyeshPV&layout=compact&theme=github_dark)
 
 
+![Linux](https://img.shields.io/badge/Linux-SME-green?style=for-the-badge&logo=linux)
+
+![DevOps](https://img.shields.io/badge/DevOps-Engineer-blue?style=for-the-badge&logo=docker)
+
+![Ansible](https://img.shields.io/badge/Ansible-Automation-red?style=for-the-badge&logo=ansible)
+
+
 ### ![Visitor](https://komarev.com/ghpvc/?username=BhagyeshPV&color=blue)
 
