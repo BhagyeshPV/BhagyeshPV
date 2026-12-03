@@ -59,9 +59,9 @@ Extensive experience managing global operations, security compliance, vulnerabil
 </p>
 
 ### Language Statistics 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BhagyeshPV&layout=compact&theme=github_dark&cache_seconds=86400)
 
-![Langauge Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=BhagyeshPV&layout=compact&theme=github_dark)
-
+---
 
 ![Linux](https://img.shields.io/badge/Linux-SME-green?style=for-the-badge&logo=linux)
 
